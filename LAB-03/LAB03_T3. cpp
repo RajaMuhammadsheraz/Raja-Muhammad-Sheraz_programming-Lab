@@ -1,0 +1,31 @@
+/*
+* LAB : 03_T3
+* Name : Raja M. Sheraz
+* Rollno : 2026-SE-27
+* Date  : 15-12-2026
+*/
+
+#include <iostream>
+#include <iomanip>
+#include <cmath>
+using namespace std;
+
+int main()
+ {
+    double weightKg, heightCm;
+    cout << "Weight (kg): ";
+    cin >> weightKg;
+    cout << "Height (cm): ";
+    cin >> heightCm;
+
+    double heightM = heightCm / 100;
+    double bmi = weightKg / pow(heightM, 2);
+    int bmiRounded = static_cast<int>(round(bmi));
+
+    cout << fixed << setprecision(2);
+    cout << "Height (m) : " << heightM << endl;
+    cout << "BMI        : " << bmi << endl;
+    cout << "BMI rounded: " << bmiRounded << endl;
+
+    return 0;
+}
