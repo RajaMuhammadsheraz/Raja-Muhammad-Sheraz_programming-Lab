@@ -1,0 +1,30 @@
+/*
+* LAB : 03_T4
+* Name : Raja M. Sheraz
+* Rollno : 2026_SE_27
+* date   : 15-12-2026
+*/
+
+#include <iostream>
+using namespace std;
+
+int main()
+{
+    int quiz1 = 7, quiz2 = 8, quiz3 = 9;
+    double fahrenheit = 98.6;
+    int obtained = 45, total = 60;
+    int bonus = 10;
+
+    double average = (quiz1 + quiz2 + quiz3) / 3.0; // BUG 1: () was missing at the start and end of quiz, first add then divide
+    double celsius = 5.0 / 9.0 * (fahrenheit - 32); // BUG 2: 5/9 gives 0, so used 5.0/9.0 bcz here we use the data type is double 
+    double percentage = obtained * 100.0 / total; // BUG 3: obtained/total give 0, so we used 100.0 first
+    bonus += 5; // BUG 4: =+ was wrong, += is correct bcz it adds 5 in 10 and makes bonous 10.
+    int leftover = 17 % 4; // BUG 5: % does not work on double
+
+    cout << "Average    : " << average << endl;
+    cout << "Celsius    : " << celsius << endl;
+    cout << "Percentage : " << percentage << endl;
+    cout << "Bonus      : " << bonus << endl;
+    cout << "Leftover   : " << leftover << endl;
+    return 0;
+}
