@@ -20,10 +20,10 @@ int main()
     int minutes = remaining / 60;
     int seconds = remaining % 60;
 
-    cout << totalSeconds << " seconds = "
-         << hours << " h "
-         << minutes << " min "
-         << seconds << " s" << endl;
+    cout << totalSeconds << " seconds = ";
+    cout << hours << " h ";
+    cout << minutes << " min ";
+    cout << seconds << " s" << endl;
 
     return 0;
 }
